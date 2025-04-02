@@ -1,4 +1,5 @@
 {{#include counter.js}}
+
 <div id="count"></div>
 
 
