@@ -25,4 +25,4 @@ updateCount();
 | ASKA |  ❌  | FSR  |  **DX11 game**; Crashes when applying FSR4 Upscaling  |  
 | Assassin's Creed Mirage |  ✔️  | DLSS |   |
 
-✔️✔️✔️
+✔️✔️✔️✔️✔️✔️✔️
