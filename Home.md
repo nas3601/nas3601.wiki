@@ -15,3 +15,5 @@
 | [A Plague Tale: Requiem](https://github.com/cdozdil/OptiScaler/wiki/A-Plague-Tale-Requiem) | ✔️ | DLSS | Use [Fakenvapi](Fakenvapi); with Nukem FG HUD will ghost due to no HUDless | [1](https://github.com/user-attachments/assets/83c3ee2d-0879-46a3-be14-d4e54b55c307) |
 | ASKA |  ❌  | FSR  |  **DX11 game**; Crashes when applying FSR4 Upscaling  |  
 | Assassin's Creed Mirage |  ✔️  | DLSS |   |
+
+✔️✔️✔️
